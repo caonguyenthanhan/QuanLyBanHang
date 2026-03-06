@@ -1,0 +1,26 @@
+# chọn chủ đề
+1. "Context-Aware" Desktop RAG (Hệ thống "Bộ não thứ hai" Local)
+Đây là phiên bản nâng cấp của việc tìm kiếm file. Thay vì tìm theo tên, bạn tìm theo ý nghĩa nội dung của tài liệu kỹ thuật, tiêu chuẩn IEEE, hoặc báo cáo cũ nằm ngay trên máy tính cá nhân.
+
+Mô tả: Ứng dụng chạy ngầm dưới System Tray (khay hệ thống). Khi bạn nhấn phím tắt (Global Hotkey), một cửa sổ chat hiện lên (giống Spotlight/PowerToys Run). Nó có khả năng đọc và index toàn bộ file PDF, Docx, Code trong folder dự án của bạn.
+
+Tính cấp thiết: Kỹ sư thường xuyên phải tra cứu lại các thông số kỹ thuật, tiêu chuẩn (như IEEE 519, TOV/TRV studies) hoặc các đoạn code cũ. Việc tìm kiếm thủ công rất mất thời gian.
+
+Điểm nhấn AI: Sử dụng Graph RAG để nối các khái niệm rời rạc (ví dụ: nối "Project Orion" với "Inverter SMA").
+
+Công nghệ:
+
+UI: Python với PySide6 (Qt) hoặc Flet (Flutter for Python) để có giao diện hiện đại, mượt mà.
+
+RAG: LangChain/LlamaIndex.
+
+Local DB: LanceDB hoặc ChromaDB (nhúng ngay trong app, không cần server).
+
+Model: Gemini 1.5 Pro/Flash (qua API) để xử lý ngữ cảnh dài (Long Context Window) cho việc tóm tắt nhiều tài liệu cùng lúc.
+
+## chi tiết
+công nghệ:
+- AI: colab serevr cá nhân gemma 
+
+
+
